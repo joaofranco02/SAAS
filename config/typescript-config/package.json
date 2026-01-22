@@ -3,7 +3,9 @@
   "version": "0.0.0",
   "private": true,
   "license": "MIT",
-  "publishConfig": {
-    "access": "public"
+  "files": ["library.json"],
+  "exports": {
+    "./library.json": "./typescript-config/library.json"
   }
 }
+

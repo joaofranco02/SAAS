@@ -1,5 +1,5 @@
 {
-  "name": "my-saas",
+  "name": "@saas/tsconfig",
   "private": true,
   "scripts": {
     "build": "turbo run build",

@@ -3,6 +3,14 @@
   "version": "0.0.0",
   "private": true,
   "license": "MIT",
+<<<<<<< HEAD
   "files": []
   }
+=======
+  "files": ["library.json"],
+  "exports": {
+    "./library.json": "./typescript-config/library.json"
+  }
+}
+>>>>>>> 16d1b4aeb55d1da177e8b501acca351655f43f0b
 
